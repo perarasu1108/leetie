@@ -2,12 +2,13 @@
 
 > *Automatically synced by [leetie](https://github.com/leetie/leetie).*
 
-## Progress Summary: 91 Solved
+## Progress Summary: 92 Solved
 
 | Slug | Problem | Difficulty | Language | Problem Link | Solution Code |
 |------|---------|-----------|----------|--------------|---------------|
 | all-possible-full-binary-trees | All Possible Full Binary Trees | Medium | java | [Problem](https://leetcode.com/problems/all-possible-full-binary-trees/) | [Solution](./solutions/Medium/0894-all-possible-full-binary-trees/solution.java) |
 | analyze-organization-hierarchy | 3482. Analyze Organization Hierarchy | Hard | mysql | [Problem](https://leetcode.com/problems/analyze-organization-hierarchy/) | [Solution](./solutions/Hard/3482-analyze-organization-hierarchy/solution.sql) |
+| apple-redistribution-into-boxes | Apple Redistribution into Boxes | Easy | java | [Problem](https://leetcode.com/problems/apple-redistribution-into-boxes/) | [Solution](./solutions/Easy/3074-apple-redistribution-into-boxes/solution.java) |
 | article-views-i | Article Views I | Easy | mysql | [Problem](https://leetcode.com/problems/article-views-i/) | [Solution](./solutions/Easy/1148-article-views-i/solution.sql) |
 | average-time-of-process-per-machine | Average Time of Process per Machine | Easy | mysql | [Problem](https://leetcode.com/problems/average-time-of-process-per-machine/) | [Solution](./solutions/Easy/1661-average-time-of-process-per-machine/solution.sql) |
 | big-countries | Big Countries | Easy | mysql | [Problem](https://leetcode.com/problems/big-countries/) | [Solution](./solutions/Easy/0595-big-countries/solution.sql) |
