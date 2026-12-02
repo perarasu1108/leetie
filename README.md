@@ -2,7 +2,7 @@
 
 > *Automatically synced by [leetie](https://github.com/leetie/leetie).*
 
-## Progress Summary: 93 Solved
+## Progress Summary: 94 Solved
 
 | Slug | Problem | Difficulty | Language | Problem Link | Solution Code |
 |------|---------|-----------|----------|--------------|---------------|
@@ -94,6 +94,7 @@
 | stone-removal-game | Stone Removal Game | Easy | java | [Problem](https://leetcode.com/problems/stone-removal-game/) | [Solution](./solutions/Easy/3360-stone-removal-game/solution.java) |
 | target-sum | Target Sum | Medium | java | [Problem](https://leetcode.com/problems/target-sum/) | [Solution](./solutions/Medium/0494-target-sum/solution.java) |
 | the-skyline-problem | The Skyline Problem | Hard | java | [Problem](https://leetcode.com/problems/the-skyline-problem/) | [Solution](./solutions/Hard/0218-the-skyline-problem/solution.java) |
+| time-needed-to-buy-tickets | Time Needed to Buy Tickets | Easy | java | [Problem](https://leetcode.com/problems/time-needed-to-buy-tickets/) | [Solution](./solutions/Easy/2073-time-needed-to-buy-tickets/solution.java) |
 | twisted-mirror-path-count | Twisted Mirror Path Count | Medium | java | [Problem](https://leetcode.com/problems/twisted-mirror-path-count/) | [Solution](./solutions/Medium/3665-twisted-mirror-path-count/solution.java) |
 | ugly-number-ii | Ugly Number II | Medium | java | [Problem](https://leetcode.com/problems/ugly-number-ii/) | [Solution](./solutions/Medium/0264-ugly-number-ii/solution.java) |
 | unique-3-digit-even-numbers | Unique 3-Digit Even Numbers | Easy | java | [Problem](https://leetcode.com/problems/unique-3-digit-even-numbers/) | [Solution](./solutions/Easy/3483-unique-3-digit-even-numbers/solution.java) |
