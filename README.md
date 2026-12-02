@@ -2,7 +2,7 @@
 
 > *Automatically synced by [leetie](https://github.com/leetie/leetie).*
 
-## Progress Summary: 97 Solved
+## Progress Summary: 98 Solved
 
 | Slug | Problem | Difficulty | Language | Problem Link | Solution Code |
 |------|---------|-----------|----------|--------------|---------------|
@@ -38,6 +38,7 @@
 | fraction-to-recurring-decimal | Fraction to Recurring Decimal | Medium | java | [Problem](https://leetcode.com/problems/fraction-to-recurring-decimal/) | [Solution](./solutions/Medium/0166-fraction-to-recurring-decimal/solution.java) |
 | get-watched-videos-by-your-friends | Get Watched Videos by Your Friends | Medium | java | [Problem](https://leetcode.com/problems/get-watched-videos-by-your-friends/) | [Solution](./solutions/Medium/1311-get-watched-videos-by-your-friends/solution.java) |
 | group-the-people-given-the-group-size-they-belong-to | Group the People Given the Group Size They Belong To | Medium | java | [Problem](https://leetcode.com/problems/group-the-people-given-the-group-size-they-belong-to/) | [Solution](./solutions/Medium/1282-group-the-people-given-the-group-size-they-belong-to/solution.java) |
+| happy-number | Happy Number | Easy | java | [Problem](https://leetcode.com/problems/happy-number/) | [Solution](./solutions/Easy/0202-happy-number/solution.java) |
 | implement-trie-prefix-tree | Implement Trie (Prefix Tree) | Medium | java | [Problem](https://leetcode.com/problems/implement-trie-prefix-tree/) | [Solution](./solutions/Medium/0208-implement-trie-prefix-tree/solution.java) |
 | insert-interval | Insert Interval | Medium | java | [Problem](https://leetcode.com/problems/insert-interval/) | [Solution](./solutions/Medium/0057-insert-interval/solution.java) |
 | invalid-tweets | Invalid Tweets | Easy | mysql | [Problem](https://leetcode.com/problems/invalid-tweets/) | [Solution](./solutions/Easy/1683-invalid-tweets/solution.sql) |
