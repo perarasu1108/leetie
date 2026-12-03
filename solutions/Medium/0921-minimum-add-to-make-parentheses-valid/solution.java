@@ -3,8 +3,8 @@
 // Difficulty: Medium
 // Tags     : String, Stack, Greedy, Bracket Sequences
 // Link     : https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/
-// Runtime  : 0 ms (beats 0%)
-// Memory   : 42304000 (beats 0%)
+// Runtime  : 0 ms (beats 100%)
+// Memory   : 42468000 (beats 92%)
 // Language : java
 // Copyright: (c) 2026 perarasu1108. All rights reserved.
 // Synced by: leetie
