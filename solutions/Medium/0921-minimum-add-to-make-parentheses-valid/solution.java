@@ -4,7 +4,7 @@
 // Tags     : String, Stack, Greedy, Bracket Sequences
 // Link     : https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/
 // Runtime  : 1 ms (beats 48%)
-// Memory   : 42488000 (beats 92%)
+// Memory   : 42300000 (beats 97%)
 // Language : java
 // Copyright: (c) 2026 perarasu1108. All rights reserved.
 // Synced by: leetie
