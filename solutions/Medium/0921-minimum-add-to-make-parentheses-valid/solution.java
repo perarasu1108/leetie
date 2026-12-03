@@ -3,8 +3,8 @@
 // Difficulty: Medium
 // Tags     : String, Stack, Greedy, Bracket Sequences
 // Link     : https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/
-// Runtime  : 1 ms (beats 48%)
-// Memory   : 42300000 (beats 97%)
+// Runtime  : 0 ms (beats 0%)
+// Memory   : 42304000 (beats 0%)
 // Language : java
 // Copyright: (c) 2026 perarasu1108. All rights reserved.
 // Synced by: leetie
@@ -14,8 +14,8 @@ class Solution {
     public int minAddToMakeValid(String s) {
         int o=0;
         int c=0;
-        for(int i=0;i<s.length();i++){
-            char ch=s.charAt(i);
+        for(char ch:s.toCharArray()){
+            
             if(ch=='(') o++;
             else{
                 if(o>0) o--;
