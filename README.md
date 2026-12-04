@@ -2,7 +2,7 @@
 
 > *Automatically synced by [leetie](https://github.com/leetie/leetie).*
 
-## Progress Summary: 103 Solved
+## Progress Summary: 104 Solved
 
 | Slug | Problem | Difficulty | Language | Problem Link | Solution Code |
 |------|---------|-----------|----------|--------------|---------------|
@@ -34,6 +34,7 @@
 | elimination-game | Elimination Game | Medium | java | [Problem](https://leetcode.com/problems/elimination-game/) | [Solution](./solutions/Medium/0390-elimination-game/solution.java) |
 | employee-bonus | Employee Bonus | Easy | mysql | [Problem](https://leetcode.com/problems/employee-bonus/) | [Solution](./solutions/Easy/0577-employee-bonus/solution.sql) |
 | employees-earning-more-than-their-managers | Employees Earning More Than Their Managers | Easy | mysql | [Problem](https://leetcode.com/problems/employees-earning-more-than-their-managers/) | [Solution](./solutions/Easy/0181-employees-earning-more-than-their-managers/solution.sql) |
+| find-customer-referee | Find Customer Referee | Easy | mysql | [Problem](https://leetcode.com/problems/find-customer-referee/) | [Solution](./solutions/Easy/0584-find-customer-referee/solution.sql) |
 | find-lucky-integer-in-an-array | Find Lucky Integer in an Array | Easy | java | [Problem](https://leetcode.com/problems/find-lucky-integer-in-an-array/) | [Solution](./solutions/Easy/1394-find-lucky-integer-in-an-array/solution.java) |
 | find-servers-that-handled-most-number-of-requests | Find Servers That Handled Most Number of Requests | Hard | java | [Problem](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/) | [Solution](./solutions/Hard/1606-find-servers-that-handled-most-number-of-requests/solution.java) |
 | find-subtree-sizes-after-changes | Find Subtree Sizes After Changes | Medium | java | [Problem](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [Solution](./solutions/Medium/3331-find-subtree-sizes-after-changes/solution.java) |
