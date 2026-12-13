@@ -2,7 +2,7 @@
 
 > *Automatically synced by [leetie](https://github.com/leetie/leetie).*
 
-## Progress Summary: 109 Solved
+## Progress Summary: 110 Solved
 
 | Slug | Problem | Difficulty | Language | Problem Link | Solution Code |
 |------|---------|-----------|----------|--------------|---------------|
@@ -91,6 +91,7 @@
 | plus-one | Plus One | Easy | java | [Problem](https://leetcode.com/problems/plus-one/) | [Solution](./solutions/Easy/0066-plus-one/solution.java) |
 | power-of-two | Power of Two | Easy | java | [Problem](https://leetcode.com/problems/power-of-two/) | [Solution](./solutions/Easy/0231-power-of-two/solution.java) |
 | product-price-at-a-given-date | Product Price at a Given Date | Medium | mysql | [Problem](https://leetcode.com/problems/product-price-at-a-given-date/) | [Solution](./solutions/Medium/1164-product-price-at-a-given-date/solution.sql) |
+| random-pick-index | Random Pick Index | Medium | java | [Problem](https://leetcode.com/problems/random-pick-index/) | [Solution](./solutions/Medium/0398-random-pick-index/solution.java) |
 | recyclable-and-low-fat-products | Recyclable and Low Fat Products | Easy | mysql | [Problem](https://leetcode.com/problems/recyclable-and-low-fat-products/) | [Solution](./solutions/Easy/1757-recyclable-and-low-fat-products/solution.sql) |
 | replace-employee-id-with-the-unique-identifier | Replace Employee ID With The Unique Identifier | Easy | mysql | [Problem](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/) | [Solution](./solutions/Easy/1378-replace-employee-id-with-the-unique-identifier/solution.sql) |
 | replace-words | Replace Words | Medium | java | [Problem](https://leetcode.com/problems/replace-words/) | [Solution](./solutions/Medium/0648-replace-words/solution.java) |

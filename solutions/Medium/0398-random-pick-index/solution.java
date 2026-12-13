@@ -1,0 +1,36 @@
+// ──────────────────────────────────────────────────
+// Problem  : 398. Random Pick Index
+// Difficulty: Medium
+// Tags     : Hash Table, Math, Reservoir Sampling, Randomized
+// Link     : https://leetcode.com/problems/random-pick-index/
+// Runtime  : 86 ms (beats 62%)
+// Memory   : 80316000 (beats 11%)
+// Language : java
+// Copyright: (c) 2026 perarasu1108. All rights reserved.
+// Synced by: leetie
+// ──────────────────────────────────────────────────
+
+public class Solution {
+    private Map<Integer, List<Integer>> indices = new HashMap<>();
+
+    public Solution(int[] nums) {
+        for (int i = 0; i < nums.length; i++) {
+            if (!indices.containsKey(nums[i])) {
+                indices.put(nums[i], new ArrayList<>());
+            }
+            indices.get(nums[i]).add(i);
+        }
+    }
+
+    public int pick(int target) {
+        Random random = new Random();
+
+        if (indices.containsKey(target)) {
+            List<Integer> targetIndices = indices.get(target);
+            int randomIndex = random.nextInt(targetIndices.size());
+            return targetIndices.get(randomIndex);
+        }
+
+        return -1;
+    }
+}
