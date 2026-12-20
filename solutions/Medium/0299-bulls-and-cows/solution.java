@@ -3,8 +3,8 @@
 // Difficulty: Medium
 // Tags     : Hash Table, String, Counting
 // Link     : https://leetcode.com/problems/bulls-and-cows/
-// Runtime  : 4 ms (beats 46%)
-// Memory   : 43484000 (beats 77%)
+// Runtime  : 4 ms (beats 60%)
+// Memory   : 43092000 (beats 52%)
 // Language : java
 // Copyright: (c) 2026 perarasu1108. All rights reserved.
 // Synced by: leetie
