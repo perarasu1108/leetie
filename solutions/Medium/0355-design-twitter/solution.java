@@ -3,8 +3,8 @@
 // Difficulty: Medium
 // Tags     : Hash Table, Linked List, Design, Heap (Priority Queue)
 // Link     : https://leetcode.com/problems/design-twitter/
-// Runtime  : 26 ms (beats 99%)
-// Memory   : 55920000 (beats 60%)
+// Runtime  : 31 ms (beats 83%)
+// Memory   : 55732000 (beats 80%)
 // Language : java
 // Copyright: (c) 2026 perarasu1108. All rights reserved.
 // Synced by: leetie
