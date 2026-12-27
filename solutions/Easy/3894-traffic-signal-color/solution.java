@@ -4,7 +4,7 @@
 // Tags     : Math, String, Simulation
 // Link     : https://leetcode.com/problems/traffic-signal-color/
 // Runtime  : 4 ms (beats 1%)
-// Memory   : 46080000 (beats 7%)
+// Memory   : 46096000 (beats 7%)
 // Language : java
 // Copyright: (c) 2026 perarasu1108. All rights reserved.
 // Synced by: leetie
