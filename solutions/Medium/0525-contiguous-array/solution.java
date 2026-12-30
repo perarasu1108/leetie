@@ -4,7 +4,7 @@
 // Tags     : Array, Hash Table, Prefix Sum
 // Link     : https://leetcode.com/problems/contiguous-array/
 // Runtime  : 24 ms (beats 76%)
-// Memory   : 64840000 (beats 72%)
+// Memory   : 64756000 (beats 82%)
 // Language : java
 // Copyright: (c) 2026 perarasu1108. All rights reserved.
 // Synced by: leetie
